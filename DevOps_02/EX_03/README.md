@@ -3,6 +3,8 @@ If Wi-Fi breaks, apt may finish some packages. Run again is safe, apt skips inst
 Without this, it will break.
 If I do not use grep check, every run adds one alias line. After three runs, three same lines in .bashrc.
 
+mkdir -p ~/devops/logs ~/devops/scripts is safe to run twice because -p keeps the command successful when the folder already exists. Plain mkdir would fail with "File exists", and with set -e that error would stop the whole script on the second run.
+
 Q2:
 Error: E: Unable to locate package nosuchpackage
 Exit code 100.
