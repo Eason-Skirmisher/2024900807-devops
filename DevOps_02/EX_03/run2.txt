@@ -1,0 +1,22 @@
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+命中:1 http://security.ubuntu.com/ubuntu noble-security InRelease
+命中:2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble InRelease
+命中:3 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-updates InRelease
+命中:4 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-backports InRelease
+正在读取软件包列表...
+正在分析软件包的依赖关系树...
+正在读取状态信息...
+有 97 个软件包可以升级。请执行 ‘apt list --upgradable’ 来查看它们。
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+正在读取软件包列表...
+正在分析软件包的依赖关系树...
+正在读取状态信息...
+git 已经是最新版 (1:2.43.0-1ubuntu7.4)。
+tree 已经是最新版 (2.1.1-2ubuntu3.24.04.2)。
+htop 已经是最新版 (3.3.0-4build1)。
+shellcheck 已经是最新版 (0.9.0-1)。
+升级了 0 个软件包，新安装了 0 个软件包，要卸载 0 个软件包，有 97 个软件包未被升级。
