@@ -1,0 +1,8 @@
+*   777e69e Merge friendly
+|\  
+| * ff6b5fb Make the greeting friendly
+* | 70f0453 Show the host in the greeting
+|/  
+* fd0a536 Add disk usage
+* 3b79903 Print the host name
+* 1c3942e Add hello.sh
