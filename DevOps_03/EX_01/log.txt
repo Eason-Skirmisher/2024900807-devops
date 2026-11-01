@@ -1,0 +1,3 @@
+fd0a536 Add disk usage
+3b79903 Print the host name
+1c3942e Add hello.sh
