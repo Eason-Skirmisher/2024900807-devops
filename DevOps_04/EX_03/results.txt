@@ -1,0 +1,10 @@
+[ OK ] GET /health → 200
+[ OK ] POST /orders → 201
+[ OK ] GET /products/1 → 200
+[ OK ] GET /products/99 → 404
+0
+[FAIL] GET /health → 000 (expected 200)
+[FAIL] POST /orders → 000 (expected 201)
+[FAIL] GET /products/1 → 000 (expected 200)
+[FAIL] GET /products/99 → 000 (expected 404)
+1
