@@ -1,0 +1,1 @@
+{"status":"ok","env":"dev"}[{"id":1,"name":"Green tea","price":4.5},{"id":2,"name":"Black tea","price":4.0},{"id":3,"name":"Coffee","price":3.5},{"id":4,"name":"Jasmine tea","price":5.0},{"id":5,"name":"Oolong tea","price":6.0}]{"detail":"Product not found"}{"ok":true}{"count":1}
