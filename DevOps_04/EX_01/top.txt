@@ -1,0 +1,31 @@
+top - 10:02:36 up  1:26,  6 users,  load average: 0.17, 0.31, 0.46
+Tasks: 320 total,   2 running, 318 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 41.2 us,  0.0 sy,  0.0 ni, 58.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3863.4 total,    199.4 free,   2867.7 used,   1078.6 buff/cache     
+MiB Swap:   3725.0 total,   3534.6 free,    190.4 used.    995.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3915 lyb       20   0   34.5g 707928 106564 S   9.1  17.9   0:21.88 MainThread
+   5574 lyb       20   0  635248 623716   6400 S   0.0  15.8   0:00.30 python3
+   2092 lyb       20   0 4066448 418448 135076 S   0.0  10.6   0:12.20 gnome-shell
+   2088 lyb       20   0 1840236 186932  58372 S   0.0   4.7   0:07.59 MainThread
+   2366 lyb       20   0   17.7g 141876  59136 S   0.0   3.6   0:02.10 MainThread
+   3935 lyb       20   0 1663100  90612  49236 S   0.0   2.3   0:02.23 MainThread
+   2987 lyb       20   0  643460  85408  67512 S   0.0   2.2   0:00.14 gsd-xsettings
+   3047 lyb       20   0 1120180  83236  78456 S   0.0   2.1   0:00.09 mutter-x11-fram
+
+top - 10:02:36 up  1:26,  6 users,  load average: 0.17, 0.31, 0.46
+Tasks: 320 total,   2 running, 318 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 44.4 us,  0.0 sy,  0.0 ni, 55.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3863.4 total,    199.3 free,   2867.7 used,   1078.6 buff/cache     
+MiB Swap:   3725.0 total,   3534.6 free,    190.4 used.    995.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   5573 lyb       20   0    4336   3140   2900 R  90.0   0.1   0:11.64 update-checker
+   2088 lyb       20   0 1840236 186932  58372 S  10.0   4.7   0:07.60 MainThread
+   3892 lyb       20   0   45972  23580  17888 S  10.0   0.6   0:05.58 code-2c33b50b16
+      1 root      20   0   23636  13940   9876 S   0.0   0.4   0:01.69 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_gp
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-sync_wq
