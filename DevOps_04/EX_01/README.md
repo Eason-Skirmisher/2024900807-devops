@@ -2,8 +2,8 @@ Q1:
 The name we see in top is just a name the process set itself. We cannot trust only this name.
 I check its real command line. I use:
 
-tr "\0" " " < /proc/4523/cmdline
-ps -fp 4523
+tr "\0" " " < /proc/5573/cmdline
+ps -fp 5573
 
 They show:
 /tmp/.sys/update-checker -c "while :; do :; done"
