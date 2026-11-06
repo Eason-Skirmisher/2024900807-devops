@@ -1,0 +1,17 @@
+● shop-api.service - Shop API
+     Loaded: loaded (/etc/systemd/system/shop-api.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2026-11-06 10:18:41 CST; 1min 26s ago
+   Main PID: 1426 (uvicorn)
+      Tasks: 2 (limit: 3189)
+     Memory: 19.6M (peak: 73.5M swap: 32.8M swap peak: 32.8M)
+        CPU: 737ms
+     CGroup: /system.slice/shop-api.service
+             └─1426 /home/lyb/course/shop-api/.venv/bin/python3 /home/lyb/shop-api/.venv/bin/uvicorn main:app --host 127.0.0.1 --port 8000
+
+11月 06 10:18:41 shell-vm systemd[1]: Started shop-api.service - Shop API.
+11月 06 10:18:42 shell-vm uvicorn[1426]: 2026-11-06 10:18:42 INFO started env=dev database=sqlite:///shop.db
+11月 06 10:18:42 shell-vm uvicorn[1426]: INFO:     Started server process [1426]
+11月 06 10:18:42 shell-vm uvicorn[1426]: INFO:     Waiting for application startup.
+11月 06 10:18:42 shell-vm uvicorn[1426]: INFO:     Application startup complete.
+11月 06 10:18:42 shell-vm uvicorn[1426]: INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+11月 06 10:19:12 shell-vm uvicorn[1426]: INFO:     127.0.0.1:43608 - "GET /health HTTP/1.1" 200 OK

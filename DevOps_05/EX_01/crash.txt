@@ -1,0 +1,12 @@
+MainPID=3329
+MainPID=3511
+11月 06 10:23:44 shell-vm uvicorn[3329]: INFO:     127.0.0.1:41666 - "GET /health HTTP/1.1" 200 OK
+11月 06 10:24:24 shell-vm systemd[1]: shop-api.service: Main process exited, code=killed, status=9/KILL
+11月 06 10:24:24 shell-vm systemd[1]: shop-api.service: Failed with result 'signal'.
+11月 06 10:24:24 shell-vm systemd[1]: shop-api.service: Scheduled restart job, restart counter is at 2.
+11月 06 10:24:24 shell-vm systemd[1]: Started shop-api.service - Shop API.
+11月 06 10:24:24 shell-vm uvicorn[3511]: 2026-11-06 10:24:24 INFO started env=dev database=sqlite:///shop.db
+11月 06 10:24:24 shell-vm uvicorn[3511]: INFO:     Started server process [3511]
+11月 06 10:24:24 shell-vm uvicorn[3511]: INFO:     Waiting for application startup.
+11月 06 10:24:24 shell-vm uvicorn[3511]: INFO:     Application startup complete.
+11月 06 10:24:24 shell-vm uvicorn[3511]: INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
