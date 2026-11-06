@@ -1,0 +1,4 @@
+drwxr-xr-x 2 root root 4096 11月  6 10:31 /etc/shop-api
+drwxr-xr-x 3 root root 4096 11月  6 10:30 /opt/shop-api
+drwxr-x--- 2 shop shop 4096 11月  6 10:50 /var/lib/shop-api
+drwxr-x--- 2 shop shop 4096 11月  6 10:50 /var/log/shop-api
