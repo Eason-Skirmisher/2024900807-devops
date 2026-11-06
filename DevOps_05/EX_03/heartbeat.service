@@ -1,0 +1,11 @@
+[Unit]
+Description=Shop API heartbeat
+After=shop-api.service
+
+[Service]
+User=lyb
+ExecStart=/usr/local/bin/heartbeat.sh
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
