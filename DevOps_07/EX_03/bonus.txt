@@ -1,0 +1,9 @@
+sudo ss -tlnp | grep 9000 :
+LISTEN 0      5            0.0.0.0:9000       0.0.0.0:*    users:(("python3",pid=11787,fd=3))                     
+
+sudo ufw status | grep 9000 :
+9000/tcp                   ALLOW       Anywhere                  
+9000/tcp (v6)              ALLOW       Anywhere (v6)             
+
+curl localhost:9000/hello.txt  (inside the VM) :
+Hello from the VM
