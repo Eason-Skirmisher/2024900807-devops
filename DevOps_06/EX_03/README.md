@@ -19,6 +19,6 @@ The API may still have that file open for a short time. If it was gzipped at onc
 
 Q3:
 Two other things that can fill the disk:
-- snap packages in /var/lib/snapd. Find them with: sudo du -xh --max-depth=1 /var | sort -h | tail
-- a deleted file still held open by a process. Find it with: sudo lsof +L1
+snap packages in /var/lib/snapd. Find them with: sudo du -xh --max-depth=1 /var | sort -h | tail
+a deleted file still held open by a process. Find it with: sudo lsof +L1
 A third one is the apt cache in /var/cache/apt/archives.
