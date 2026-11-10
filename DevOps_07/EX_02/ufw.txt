@@ -1,0 +1,9 @@
+状态： 激活
+
+     至                          动作          来自
+     -                          --          --
+[ 1] OpenSSH                    ALLOW IN    Anywhere                  
+[ 2] 8000/tcp                   ALLOW IN    Anywhere                  
+[ 3] OpenSSH (v6)               ALLOW IN    Anywhere (v6)             
+[ 4] 8000/tcp (v6)              ALLOW IN    Anywhere (v6)             
+
