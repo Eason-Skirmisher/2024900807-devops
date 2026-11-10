@@ -1,0 +1,11 @@
+Failed logins: 1338
+
+Top 3 user names tried:
+    274 admin
+    206 root
+    138 test
+
+Errors: 10
+Message: order failed: product=9 does not exist
+
+Best product: product=3 (160 orders)
