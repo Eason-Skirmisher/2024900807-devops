@@ -1,0 +1,47 @@
+warning: logrotate in debug mode does nothing except printing debug messages!  Consider using verbose mode (-v) instead if this is not what you want.
+
+reading config file /etc/logrotate.d/shop-api
+Reading state from file: /var/lib/logrotate/status
+Allocating hash table for state file, size 64 entries
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+Creating new state
+
+Handling 1 logs
+
+rotating pattern: /var/log/shop-api/*.log  after 1 days (7 rotations)
+empty log files are not rotated, old logs are removed
+considering log /var/log/shop-api/app.log
+  Now: 2026-11-10 15:56
+  Last rotated at 2026-11-10 15:55
+  log does not need rotating (log has already been rotated)
+总计 8
+-rw-r--r-- 1 shop shop  52 11月 10 15:56 app.log
+-rw-r--r-- 1 shop shop 435 11月 10 15:55 app.log.1
+2026-11-10 15:56:56 INFO order product=1 quantity=1
