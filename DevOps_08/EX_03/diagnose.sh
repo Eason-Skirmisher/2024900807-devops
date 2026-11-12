@@ -59,6 +59,18 @@ check_errors() {
     fi
 }
 
+check_load() {
+    local load cores
+    load=$(cut -d' ' -f1 /proc/loadavg)
+    cores=$(nproc)
+    if awk -v l="$load" -v c="$cores" 'BEGIN { exit !(l > c) }'; then
+        warn "load $load is higher than $cores cores"
+    else
+        ok "load $load (cores: $cores)"
+    fi
+}
+
+check_load
 check_service
 check_port
 check_http
