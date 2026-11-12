@@ -1,0 +1,35 @@
+[ OK ] service shop-api is active
+[ OK ] port 8000 is listening
+[ OK ] http://localhost:8000/health answers
+[ OK ] disk / is 51% full
+[ OK ] errors: 5 in the last hour
+Summary: 5 OK, 0 WARN, 0 FAIL
+exit: 0
+[ OK ] service shop-api is active
+[FAIL] port 9999 is not listening
+[FAIL] http://localhost:9999/health does not answer
+[ OK ] disk / is 51% full
+[ OK ] errors: 5 in the last hour
+Summary: 3 OK, 0 WARN, 2 FAIL
+exit: 1
+[ OK ] service shop-api is active
+[ OK ] port 8000 is listening
+[ OK ] http://localhost:8000/health answers
+[WARN] disk / is 51% full (warn at 1%)
+[ OK ] errors: 5 in the last hour
+Summary: 4 OK, 1 WARN, 0 FAIL
+exit: 1
+[ OK ] service shop-api is active
+[ OK ] port 8000 is listening
+[ OK ] http://localhost:8000/health answers
+[ OK ] disk / is 51% full
+[WARN] errors: 5 in the last hour
+Summary: 4 OK, 1 WARN, 0 FAIL
+exit: 1
+[FAIL] service shop-api is not active
+[FAIL] port 8000 is not listening
+[FAIL] http://localhost:8000/health does not answer
+[ OK ] disk / is 51% full
+[ OK ] errors: 5 in the last hour
+Summary: 2 OK, 0 WARN, 3 FAIL
+exit: 1
