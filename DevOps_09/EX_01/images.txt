@@ -1,0 +1,5 @@
+IMAGE                ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest   cf1b20a0c89a       25.9kB         9.49kB   U    
+nginx:1.27           6784fb0834aa        282MB         75.5MB        
+postgres:15          2663a9f0fde5        659MB          170MB        
+postgres:16          dd2bf3ce2dc8        667MB          172MB        
