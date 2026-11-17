@@ -1,0 +1,5 @@
+README.md
+*.txt
+!requirements.txt 
+# "*.txt" also matches requirements.txt, and then COPY requirements.txt fails. So we put requirements.txt back with "!".
+.venv
