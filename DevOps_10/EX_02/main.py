@@ -120,3 +120,4 @@ def count_orders():
     """How many orders?"""
     with Session(engine) as db:
         return {"count": db.scalar(select(func.count()).select_from(Order))}
+# version 1.1
