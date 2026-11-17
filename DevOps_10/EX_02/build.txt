@@ -1,0 +1,32 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  8.704kB
+Step 1/7 : FROM python:3.12-slim
+ ---> 5e2bdb1b0d54
+Step 2/7 : WORKDIR /app
+ ---> Using cache
+ ---> 9ca386a0296c
+Step 3/7 : COPY requirements.txt .
+ ---> Using cache
+ ---> 04bc5a42e851
+Step 4/7 : RUN pip install --no-cache-dir     -i https://pypi.tuna.tsinghua.edu.cn/simple     -r requirements.txt
+ ---> Using cache
+ ---> 8c77f864bcc8
+Step 5/7 : COPY . .
+ ---> 5da116add5a8
+Step 6/7 : EXPOSE 8000
+ ---> Running in 347181e180d8
+ ---> Removed intermediate container 347181e180d8
+ ---> 3f4e30ac7ff4
+Step 7/7 : CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+ ---> Running in c99e1010ddc4
+ ---> Removed intermediate container c99e1010ddc4
+ ---> 98d72e6d376e
+Successfully built 98d72e6d376e
+Successfully tagged shop-api:1.1
+
+real	0m0.985s
+user	0m0.004s
+sys	0m0.007s
