@@ -1,0 +1,4 @@
+[ OK ] products loaded
+[ OK ] customers loaded
+[ OK ] orders loaded
+orders: 1205

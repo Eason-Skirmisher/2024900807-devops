@@ -1,0 +1,17 @@
+services:
+  shopdb:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: shop
+      POSTGRES_PASSWORD: ${SHOP_DB_PASSWORD}
+      POSTGRES_DB: shop
+    volumes:
+      - shopdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U shop -d shop"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  shopdata:
