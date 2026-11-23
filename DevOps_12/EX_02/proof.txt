@@ -1,0 +1,7 @@
+       name        
+-------------------
+ Revenue per month
+ Orders per city
+ Shop overview
+(3 rows)
+
