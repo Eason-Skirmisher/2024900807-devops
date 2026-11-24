@@ -1,0 +1,32 @@
+== who and when ==
+student
+shell-vm
+2026年 11月 24日 星期二 09:21:45 CST
+== load.sh, first run ==
+[ OK ] teas loaded
+[ OK ] clients loaded
+[ OK ] sales loaded
+teas: 10
+clients: 50
+sales: 912
+exit code: 0
+== load.sh, second run ==
+[ OK ] teas loaded
+[ OK ] clients loaded
+[ OK ] sales loaded
+teas: 10
+clients: 50
+sales: 912
+exit code: 0
+== services ==
+NAME                   IMAGE                        COMMAND                   SERVICE       CREATED          STATUS                    PORTS
+exam12-metabase-1      metabase/metabase:v0.50.29   "/app/run_metabase.sh"    metabase      35 minutes ago   Up 35 minutes             0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+exam12-metabase-db-1   postgres:16                  "docker-entrypoint.s…"   metabase-db   35 minutes ago   Up 35 minutes (healthy)   5432/tcp
+exam12-teadb-1         postgres:16                  "docker-entrypoint.s…"   teadb         35 minutes ago   Up 35 minutes (healthy)   5432/tcp
+== Metabase: databases ==
+Tea on host teadb
+== Metabase: saved questions ==
+Revenue per month (line)
+Sales per city (bar)
+== Metabase: dashboards ==
+Tea overview: 2 questions
