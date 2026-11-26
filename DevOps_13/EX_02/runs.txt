@@ -1,0 +1,3 @@
+ab73b02 Install the packages before the import - green
+e287642 A first workflow - red, step "Import the API" failed: No module named 'fastapi'
+c4a327e The shop API - no workflow yet, no run

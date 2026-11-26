@@ -1,0 +1,15 @@
+name: ci
+on: [push]
+
+jobs:
+  check:
+    runs-on: vm
+    steps:
+      - name: Say hello
+        run: echo "Hello from the runner. Commit ${{ gitea.sha }}"
+      - name: Get the code
+        run: git clone http://gitea:3000/${{ gitea.repository }}.git code
+      - name: Install the packages
+        run: pip install --no-cache-dir -i https://pypi.tuna.tsinghua.edu.cn/simple -r code/requirements.txt
+      - name: Import the API
+        run: cd code && python -c "import main; print('main.py imports fine')"
