@@ -1,0 +1,12 @@
+log:
+  level: info
+runner:
+  file: .runner
+  capacity: 1
+  timeout: 30m
+  labels:
+    - "vm:docker://ci-python:1.0"
+container:
+  network: forge
+  force_pull: false
+  options: --add-host=host.docker.internal:host-gateway
