@@ -1,0 +1,34 @@
+name: ci
+on: [push]
+
+jobs:
+  test:
+    runs-on: vm
+    steps:
+      - name: Get the code
+        run: git clone http://gitea:3000/${{ gitea.repository }}.git code
+      - name: Install the packages
+        run: pip install --no-cache-dir -i https://pypi.tuna.tsinghua.edu.cn/simple -r code/requirements.txt pytest httpx
+      - name: Run the tests
+        run: cd code && python -m pytest -q
+
+  deploy:
+    runs-on: vm
+    needs: test
+    steps:
+      - name: Get the SSH key
+        env:
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+      - name: Deploy on the VM
+        run: |
+          version=$(echo "${{ gitea.sha }}" | cut -c1-7)
+          ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=no \
+            lyb@host.docker.internal "~/shop-deploy/deploy.sh $version"
+      - name: Check the API
+        run: |
+          ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=no \
+            lyb@host.docker.internal "sleep 5 && curl -fs localhost:8000/health"

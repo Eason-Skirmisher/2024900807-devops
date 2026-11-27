@@ -1,0 +1,6 @@
+2a832aa Deploy on push
+5c0e49b Add the postgres driver
+1f8ada3 Revert "Break a test"
+NAME                IMAGE                                     COMMAND                   SERVICE   CREATED              STATUS                    PORTS
+shop-deploy-api-1   localhost:3000/student/shop-api:2a832aa   "uvicorn main:app --…"   api       About a minute ago   Up About a minute         0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+shop-deploy-db-1    postgres:16                               "docker-entrypoint.s…"   db        12 minutes ago       Up 12 minutes (healthy)   5432/tcp
