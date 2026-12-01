@@ -6,6 +6,7 @@ runner:
   timeout: 30m
   labels:
     - "vm:docker://ci-python:1.0"
+    - "java:docker://ci-java:1.0"
 container:
   network: forge
   force_pull: false
