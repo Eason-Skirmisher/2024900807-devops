@@ -1,0 +1,42 @@
+name: ci
+on: [push]
+
+jobs:
+  test:
+    runs-on: java
+    steps:
+      - name: Get the code
+        run: git clone http://gitea:3000/${{ gitea.repository }}.git code
+      - name: Run the tests
+        run: cd code && mvn -B test
+
+  deploy:
+    runs-on: vm
+    needs: test
+    steps:
+      - name: Get the SSH key
+        env:
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+      - name: Deploy on the VM
+        run: |
+          version=$(echo "${{ gitea.sha }}" | cut -c1-7)
+          ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=no \
+            lyb@host.docker.internal "~/kitchen-deploy/deploy.sh $version"
+
+      - name: Check the API
+        run: |
+          version=$(echo "${{ gitea.sha }}" | cut -c1-7)
+          for i in 1 2 3 4 5 6; do
+            if curl -fs http://host.docker.internal:8080/health | grep -q "$version"; then
+              echo "the VM runs $version"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "the VM does not run $version"
+          curl -s http://host.docker.internal:8080/health
+          exit 1
