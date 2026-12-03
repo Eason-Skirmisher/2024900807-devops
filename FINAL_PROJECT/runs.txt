@@ -3,21 +3,20 @@ ce37165  Part C: add the workflow, only the test job
 
 e78e224  Part C: deploy the green commit
   test    green.
-  deploy  green. It ran ./deploy.sh e78e224 on the VM, and
-          curl localhost:8080/health answered {"status":"ok","version":"e78e224"}.
+  deploy  green. It ran ./deploy.sh e78e224 on the VM, and curl localhost:8080/health answered {"status":"ok","version":"e78e224"}.
 
 1310a42  Part C: check the version in /health
   test    green.
-  deploy  green. The check step waited for the new version and printed
-          "the VM runs 1310a42".
+  deploy  green. The check step waited for the new version and printed "the VM runs 1310a42".
 
 25e1a14  Part C: a line in the README
   test    green.
-  deploy  green. The check step printed "the VM runs 25e1a14", so a push
-          with only a README change still rebuilt and deployed the API.
-          curl localhost:8080/health answered {"status":"ok","version":"25e1a14"}.
+  deploy  green. The check step printed "the VM runs 25e1a14", so a push with only a README change still rebuilt and deployed the API. curl localhost:8080/health answered {"status":"ok","version":"25e1a14"}.
 
 6b44121  Part C: check the version on the VM
   test    green.
-  deploy  green. The check step now runs curl on the VM through SSH, like the
-          step of Session 14, and it printed "the VM runs 6b44121".
+  deploy  green. The check step now runs curl on the VM through SSH, like the step of Session 14, and it printed "the VM runs 6b44121".
+
+ff98532  Part D: add the tests of the eta
+  test    red. It failed because etaMinutes does not exist yet.
+  deploy  skipped, because the tests are red. The VM still runs 6b44121.
