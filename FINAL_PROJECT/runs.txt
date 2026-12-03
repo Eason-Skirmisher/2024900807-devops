@@ -20,3 +20,6 @@ e78e224  Part C: deploy the green commit
 ff98532  Part D: add the tests of the eta
   test    red. It failed because etaMinutes does not exist yet.
   deploy  skipped, because the tests are red. The VM still runs 6b44121.
+
+4fcbfbc  Part D: add the eta in the API
+  test    green. deploy green. curl localhost:8080/eta answers {"waiting":1,"minutes":2}.
