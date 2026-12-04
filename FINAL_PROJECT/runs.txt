@@ -29,3 +29,8 @@ ff98532  Part D: add the tests of the eta
   I ran ./rollback.sh 6b44121 on the VM. It did not build anything: it only changed API_VERSION in .env, pulled the existing image and restarted the api.
   /health answered {"status":"ok","version":"6b44121"} and /eta answered 404, because that image has no route /eta.
   Then I re-ran the deploy job of 4fcbfbc in Gitea. /health is 4fcbfbc again, and /eta answers {"waiting":1,"minutes":2}.
+
+aa4b93e  Part E: deploy the last version again
+  test    green.
+  deploy  green. /health answered {"status":"ok","version":"aa4b93e"} and
+          /eta answered {"waiting":1,"minutes":2} again.
